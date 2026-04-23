@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<PCF
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="../../../../../pcf.xsd">
+  <DetailViewPanel
+    id="ClaimLossDetailsDV">
+    <Variable
+      name="Claim"
+      type="Claim"/>
+    <InputColumn>
+      <Label
+        label="&quot;Loss Incident Information&quot;"/>
+      <TypeKeyInput
+        id="LossCause"
+        label="&quot;Loss Cause&quot;"
+        value="Claim.LossCause"
+        valueType="typekey.LossCause"
+        editable="true"
+        required="true"/>
+      <MonetaryAmountInput
+        id="EstimatedDamage"
+        label="&quot;Estimated Property Damage&quot;"
+        value="Claim.PropertyDamage_Ext"
+        editable="true"/>
+      <BooleanRadioInput
+        id="EmergencyRepair"
+        label="&quot;Is Emergency Repair Needed?&quot;"
+        value="Claim.IsEmergencyRepair_Ext"
+        editable="true"/>
+      <TextAreaInput
+        id="Description"
+        label="&quot;Detailed Description&quot;"
+        value="Claim.Description"
+        numRows="3"
+        editable="true"/>
+    </InputColumn>
+  </DetailViewPanel>
+</PCF>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<PCF
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="../../../../../pcf.xsd">
+  <Page
+    id="ClaimSummary"
+    title="&quot;Claim Summary: &quot; + Claim.ClaimNumber">
+    <LocationRef
+      location="Claim(Claim)"/>
+    <Variable
+      name="Claim"
+      type="Claim"/>
+    <Screen
+      id="ClaimSummaryScreen">
+      <PanelRef
+        def="ClaimSummaryDV(Claim)"/>
+      <PanelRef
+        def="ClaimLossDetailsDV(Claim)"/>
+    </Screen>
+  </Page>
+</PCF>

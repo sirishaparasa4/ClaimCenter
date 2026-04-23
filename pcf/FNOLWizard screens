@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<PCF
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="../../../../../pcf.xsd">
+  <Screen
+    id="FNOLWizard_BasicInfoScreen">
+    <Variable
+      name="Claim"
+      type="Claim"/>
+    <Toolbar>
+      <WizardButtons/>
+    </Toolbar>
+    <DetailViewPanel>
+      <InputColumn>
+        <Label
+          label="&quot;Step 1: Reported By&quot;"/>
+        <TextInput
+          id="ReporterName"
+          label="&quot;Reporter Name&quot;"
+          value="Claim.ReporterName"
+          required="true"
+          editable="true"/>
+        <DateInput
+          id="LossDate"
+          label="&quot;Date of Loss&quot;"
+          value="Claim.LossDate"
+          required="true"
+          editable="true"/>
+        <InputDivider/>
+        <Label
+          label="&quot;Loss Location&quot;"/>
+        <AddressInputSetRef
+          def="AddressInputSet(Claim.AddressOwner)"/>
+      </InputColumn>
+    </DetailViewPanel>
+  </Screen>
+</PCF>
